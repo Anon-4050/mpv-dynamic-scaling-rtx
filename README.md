@@ -1,5 +1,8 @@
 # mpv dynamic scaling for NVIDIA RTX
 
+> Newer work: these scripts grew into **Asl**, a Windows player built around mpv. Its findings, and later its scripts and
+> player, are at [asl-player](https://github.com/Anon-4050/asl-player). This repository stays as it is.
+
 mpv scripts for Windows that run NVIDIA **RTX Video Super Resolution (VSR)** and **RTX Video HDR** inside mpv.
 A film can be cropped to a ratio you pick *before* the upscaler, so VSR does the whole enlargement.
 An on-screen card shows every setting and why it is on or off; interpolation blends frames only when the frame rate needs it.
