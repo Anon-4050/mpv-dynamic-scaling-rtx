@@ -2,7 +2,7 @@
 
 > **These scripts grew into [asl-experience](https://github.com/Anon-4050/asl-experience):** films and music on a Windows PC, the
 > way they were made, with intact dynamics. It is built around mpv and FFmpeg, and adds 3D sound on earphones, Atmos, film
-> tone, and RTX only where it helps. It is in testing, with no download yet. This repository stays as it is.
+> tone, and RTX only where it helps. The first test version, [r96](https://github.com/Anon-4050/asl-experience/releases/tag/r96), is ready to download. This repository stays as it is.
 
 mpv scripts for Windows that run NVIDIA **RTX Video Super Resolution (VSR)** and **RTX Video HDR** inside mpv.
 A film can be cropped to a ratio you pick *before* the upscaler, so VSR does the whole enlargement.
